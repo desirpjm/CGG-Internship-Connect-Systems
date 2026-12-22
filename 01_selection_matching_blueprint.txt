@@ -1,0 +1,451 @@
+# SPREADSHEET FRAMEWORK: CGG Internship Connect: Selection & Matching 
+Generated on: 2026-12-22T05:59:14.145Z
+
+========================================
+1. TABS, HEADERS & FORMULAS
+========================================
+
+### Tab: "Mentor Applications" (Rows: 54, Cols: 24)
+ Headers (Row 1): A1: "Timestamp" | B1: "Full Name" | C1: "Email Address " | D1: "WhatsApp Number (for cohort group)" | E1: "Country" | F1: "City, State / Province" | G1: "College Name and Year of Graduation (if still studying) " | H1: "What is your current role?" | I1: "If working, what is your current job title and company?" | J1: "How many internships have you completed?" | K1: "List the top 2–3 internships you have completed, including company name, role, and whether it was remote or in-person." | L1: "What fields or industries have your internships been in? (Select all that apply)" | M1: "How long have you been active on LinkedIn?" | N1: "Have you ever used LinkedIn to find an internship or make a career connection?" | O1: "Would you be comfortable guiding your mentee through setting up and optimising her LinkedIn profile?" | P1: "What specific skills or knowledge do you feel most confident sharing with a mentee?" | Q1: "What is the biggest mistake you made during your internship search, and what did you learn from it?" | R1: "Describe a time you helped a friend or junior navigate a career decision. What happened?" | S1: "How many mentees are you comfortable taking on this cohort?" | T1: "What days and times are you generally available for calls?" | U1: "Are you open to continuing with your mentee beyond 6 weeks on a paid basis (Tier 2 extension, 100% of the fee goes to you)?" | V1: "Do you commit to completing the full 6-week program with your mentee?" | W1: "How did you hear about CGG Internship Connect? " | X1: "Instagram handle"
+ Formulas:
+ - A16: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentor Applications!A16:X26")
+ - A27: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentor Applications!A27:X28")
+
+ - A29: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentor Applications!A29:Y36")
+
+ - A37: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentor Applications!A37:X40")
+ - A41: =IMPORTRANGE("[REDACTED_SHEET_ID]","Mentor Applications!A41:X54")
+
+### Tab: "Mentee Applications" (Rows: 259, Cols: 25)
+ Headers (Row 1): A1: "Timestamp" | B1: "Full Name" | C1: "Email Address" | D1: "WhatsApp Number" | E1: "City, State / Province" | F1: "College Name" | G1: "Year of Study" | H1: "Field of Study / Major" | I1: "Have you ever done an internship before?" | J1: "If yes, briefly describe it." | K1: "What type of internship are you most interested in? (select up to 2)" | L1: "Are you open to remote internships only, or in-person too?" | M1: "Do you currently have a LinkedIn profile?" | N1: "If yes: please paste your LinkedIn profile link (URL) here." | O1: "Have you ever used LinkedIn to apply for internships or connect with professionals?" | P1: "What is your biggest challenge right now when it comes to finding an internship?" | Q1: "Do you have a resume ready?" | R1: "Have you applied to internships before?" | S1: "Which platforms have you tried for internship hunting? (Select all that apply)" | T1: "What do you specifically hope to get out of this program? (100-150 words)" | U1: "On a scale of 1–5, how motivated are you to land an internship in the next 3 months?" | V1: "Are you willing to commit to at least 3 calls with your mentor over 6 weeks and complete tasks between sessions?" | W1: "Program Tier Acknowledgment" | X1: "How did you hear about CGG Internship Connect?" | Y1: "Instagram handle"
+ Formulas:
+ - A105: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentee Applications!A105:Y120")
+ - A121: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentee Applications!A121:Y163")
+
+ - A164: =IMPORTRANGE("[REDACTED_SHEET_ID]", "Mentee Applications!A164:Y184")
+ - A185: =IMPORTRANGE("[REDACTED_SHEET_ID]","MENTEE APPLICATIONS!A185:Y259")
+
+### Tab: "Selection (Vaishnavi & Hania)" (Rows: 439, Cols: 258)
+ Headers (Row 1): A1: "Evaluator " | B1: "Candidate Name" | C1: "Reason" | D1: "Mentee Data" | E1: "Score (2 indicates decent, 3 is exceptional)" | F1: "Extra Notes" | G1: "Who will invite them to an interview?" | H1: "Have we sent the email?" | I1: "" | J1: "" | K1: "" | L1: "" | M1: "" | N1: "" | O1: "" | P1: "" | Q1: "" | R1: "" | S1: "" | T1: "" | U1: "" | V1: "" | W1: "" | X1: "" | Y1: "" | Z1: "" | AA1: "" | AB1: "" | AC1: "" | AD1: "" | AE1: "" | AF1: "" | AG1: "" | AH1: "" | AI1: "" | AJ1: "" | AK1: "" | AL1: "" | AM1: "" | AN1: "" | AO1: "" | AP1: "" | AQ1: "" | AR1: "" | AS1: "" | AT1: "" | AU1: "" | AV1: "" | AW1: "" | AX1: "" | AY1: "" | AZ1: "" | BA1: "" | BB1: "" | BC1: "" | BD1: "" | BE1: "" | BF1: "" | BG1: "" | BH1: "" | BI1: "" | BJ1: "" | BK1: "" | BL1: "" | BM1: "" | BN1: "" | BO1: "" | BP1: "" | BQ1: "" | BR1: "" | BS1: "" | BT1: "" | BU1: "" | BV1: "" | BW1: "" | BX1: "" | BY1: "" | BZ1: "" | CA1: "" | CB1: "" | CC1: "" | CD1: "" | CE1: "" | CF1: "" | CG1: "" | CH1: "" | CI1: "" | CJ1: "" | CK1: "" | CL1: "" | CM1: "" | CN1: "" | CO1: "" | CP1: "" | CQ1: "" | CR1: "" | CS1: "" | CT1: "" | CU1: "" | CV1: "" | CW1: "" | CX1: "" | CY1: "" | CZ1: "" | DA1: "" | DB1: "" | DC1: "" | DD1: "" | DE1: "" | DF1: "" | DG1: "" | DH1: "" | DI1: "" | DJ1: "" | DK1: "" | DL1: "" | DM1: "" | DN1: "" | DO1: "" | DP1: "" | DQ1: "" | DR1: "" | DS1: "" | DT1: "" | DU1: "" | DV1: "" | DW1: "" | DX1: "" | DY1: "" | DZ1: "" | EA1: "" | EB1: "" | EC1: "" | ED1: "" | EE1: "" | EF1: "" | EG1: "" | EH1: "" | EI1: "" | EJ1: "" | EK1: "" | EL1: "" | EM1: "" | EN1: "" | EO1: "" | EP1: "" | EQ1: "" | ER1: "" | ES1: "" | ET1: "" | EU1: "" | EV1: "" | EW1: "" | EX1: "" | EY1: "" | EZ1: "" | FA1: "" | FB1: "" | FC1: "" | FD1: "" | FE1: "" | FF1: "" | FG1: "" | FH1: "" | FI1: "" | FJ1: "" | FK1: "" | FL1: "" | FM1: "" | FN1: "" | FO1: "" | FP1: "" | FQ1: "" | FR1: "" | FS1: "" | FT1: "" | FU1: "" | FV1: "" | FW1: "" | FX1: "" | FY1: "" | FZ1: "" | GA1: "" | GB1: "" | GC1: "" | GD1: "" | GE1: "" | GF1: "" | GG1: "" | GH1: "" | GI1: "" | GJ1: "" | GK1: "" | GL1: "" | GM1: "" | GN1: "" | GO1: "" | GP1: "" | GQ1: "" | GR1: "" | GS1: "" | GT1: "" | GU1: "" | GV1: "" | GW1: "" | GX1: "" | GY1: "" | GZ1: "" | HA1: "" | HB1: "" | HC1: "" | HD1: "" | HE1: "" | HF1: "" | HG1: "" | HH1: "" | HI1: "" | HJ1: "" | HK1: "" | HL1: "" | HM1: "" | HN1: "" | HO1: "" | HP1: "" | HQ1: "" | HR1: "" | HS1: "" | HT1: "" | HU1: "" | HV1: "" | HW1: "" | HX1: "" | HY1: "" | HZ1: "" | IA1: "" | IB1: "" | IC1: "" | ID1: "" | IE1: "" | IF1: "" | IG1: "" | IH1: "" | II1: "" | IJ1: "" | IK1: "" | IL1: "" | IM1: "" | IN1: "" | IO1: "" | IP1: "" | IQ1: "" | IR1: "" | IS1: "" | IT1: "" | IU1: "" | IV1: "" | IW1: "" | IX1: ""
+ Formulas:
+ - D2:D64 (63 rows, sample D2): =IF(B2="", "", HYPERLINK("#gid=186747359&range=B" & MATCH(B2, 'Mentee Applications'!B:B, 0), "🔗 Click to View Row"))
+
+ - D69:D353 (285 rows, sample D69): =IF(B69="", "", HYPERLINK("#gid=186747359&range=B" & MATCH(B69, 'Mentee Applications'!B:B, 0), "🔗 Click to View Row"))
+
+ - Z116: ='Mentee Applications'!B120:B170
+ - Z117: ='Mentee Applications'!B121:B171
+ - Z118: ='Mentee Applications'!B122:B172
+ - Z119: ='Mentee Applications'!B123:B173
+ - Z120: ='Mentee Applications'!B124:B174
+ - Z121: ='Mentee Applications'!B125:B175
+ - Z122: ='Mentee Applications'!B126:B176
+ - Z123: ='Mentee Applications'!B127:B177
+ - Z124: ='Mentee Applications'!B128:B178
+ - Z125: ='Mentee Applications'!B129:B179
+ - Z126: ='Mentee Applications'!B130:B180
+ - Z127: ='Mentee Applications'!B131:B181
+ - Z128: ='Mentee Applications'!B132:B182
+ - Z129: ='Mentee Applications'!B133:B183
+ - Z130: ='Mentee Applications'!B134:B184
+ - Z131: ='Mentee Applications'!B135:B185
+ - Z132: ='Mentee Applications'!B136:B186
+ - Z133: ='Mentee Applications'!B137:B187
+ - Z134: ='Mentee Applications'!B138:B188
+ - Z135: ='Mentee Applications'!B139:B189
+ - Z136: ='Mentee Applications'!B140:B190
+ - Z137: ='Mentee Applications'!B141:B191
+ - Z138: ='Mentee Applications'!B142:B192
+ - Z139: ='Mentee Applications'!B143:B193
+ - Z140: ='Mentee Applications'!B144:B194
+ - Z141: ='Mentee Applications'!B145:B195
+ - Z142: ='Mentee Applications'!B146:B196
+ - Z143: ='Mentee Applications'!B147:B197
+ - Z144: ='Mentee Applications'!B148:B198
+ - Z145: ='Mentee Applications'!B149:B199
+ - Z146: ='Mentee Applications'!B150:B200
+ - Z147: ='Mentee Applications'!B151:B201
+ - Z148: ='Mentee Applications'!B152:B202
+ - Z149: ='Mentee Applications'!B153:B203
+ - Z150: ='Mentee Applications'!B154:B204
+ - Z151: ='Mentee Applications'!B155:B760
+ - Z152: ='Mentee Applications'!B156:B761
+ - Z153: ='Mentee Applications'!B157:B762
+ - Z154: ='Mentee Applications'!B158:B763
+ - Z155: ='Mentee Applications'!B159:B764
+ - Z156: ='Mentee Applications'!B160:B765
+ - Z157: ='Mentee Applications'!B161:B766
+ - Z158: ='Mentee Applications'!B162:B767
+ - Z159: ='Mentee Applications'!B163:B768
+ - Z160: ='Mentee Applications'!B164:B769
+ - Z161: ='Mentee Applications'!B165:B770
+ - Z162: ='Mentee Applications'!B166:B771
+ - Z163: ='Mentee Applications'!B167:B772
+ - Z164: ='Mentee Applications'!B168:B773
+ - Z165: ='Mentee Applications'!B169:B774
+ - Z166: ='Mentee Applications'!B170:B775
+ - Z167: ='Mentee Applications'!B171:B776
+ - Z168: ='Mentee Applications'!B172:B777
+ - Z169: ='Mentee Applications'!B173:B778
+ - Z170: ='Mentee Applications'!B174:B779
+ - Z171: ='Mentee Applications'!B175:B780
+ - Z172: ='Mentee Applications'!B176:B781
+ - Z173: ='Mentee Applications'!B177:B782
+ - Z174: ='Mentee Applications'!B178:B783
+ - Z175: ='Mentee Applications'!B179:B784
+ - Z176: ='Mentee Applications'!B180:B785
+ - Z177: ='Mentee Applications'!B181:B786
+ - Z178: ='Mentee Applications'!B182:B787
+ - Z179: ='Mentee Applications'!B183:B788
+ - Z180: ='Mentee Applications'!B184:B789
+ - Z181: ='Mentee Applications'!B185:B790
+ - Z182: ='Mentee Applications'!B186:B791
+ - Z183: ='Mentee Applications'!B187:B792
+ - Z184: ='Mentee Applications'!B188:B793
+ - Z185: ='Mentee Applications'!B189:B794
+ - Z186: ='Mentee Applications'!B190:B795
+ - Z187: ='Mentee Applications'!B191:B796
+ - Z188: ='Mentee Applications'!B192:B797
+ - Z189: ='Mentee Applications'!B193:B798
+ - Z190: ='Mentee Applications'!B194:B799
+ - Z191: ='Mentee Applications'!B195:B800
+ - Z192: ='Mentee Applications'!B196:B801
+ - Z193: ='Mentee Applications'!B197:B802
+ - Z194: ='Mentee Applications'!B198:B803
+ - Z195: ='Mentee Applications'!B199:B804
+ - Z196: ='Mentee Applications'!B200:B805
+ - Z197: ='Mentee Applications'!B201:B806
+ - Z198: ='Mentee Applications'!B202:B807
+ - Z199: ='Mentee Applications'!B203:B808
+ - Z200: ='Mentee Applications'!B204:B809
+ - Z201: ='Mentee Applications'!B760:B810
+ - Z202: ='Mentee Applications'!B761:B811
+ - Z203: ='Mentee Applications'!B762:B812
+ - Z204: ='Mentee Applications'!B763:B813
+ - Z205: ='Mentee Applications'!B764:B814
+ - Z206: ='Mentee Applications'!B765:B815
+ - Z207: ='Mentee Applications'!B766:B816
+ - Z208: ='Mentee Applications'!B767:B817
+ - Z209: ='Mentee Applications'!B768:B818
+ - Z210: ='Mentee Applications'!B769:B819
+ - Z211: ='Mentee Applications'!B770:B820
+ - Z212: ='Mentee Applications'!B771:B821
+ - Z213: ='Mentee Applications'!B772:B822
+ - Z214: ='Mentee Applications'!B773:B823
+ - Z215: ='Mentee Applications'!B774:B824
+ - Z216: ='Mentee Applications'!B775:B825
+ - Z217: ='Mentee Applications'!B776:B826
+ - Z218: ='Mentee Applications'!B777:B827
+ - Z219: ='Mentee Applications'!B778:B828
+ - Z220: ='Mentee Applications'!B779:B829
+ - Z221: ='Mentee Applications'!B780:B830
+ - Z222: ='Mentee Applications'!B781:B831
+ - Z223: ='Mentee Applications'!B782:B832
+ - Z224: ='Mentee Applications'!B783:B833
+ - Z225: ='Mentee Applications'!B784:B834
+ - Z226: ='Mentee Applications'!B785:B835
+ - Z227: ='Mentee Applications'!B786:B836
+ - Z228: ='Mentee Applications'!B787:B837
+ - Z229: ='Mentee Applications'!B788:B838
+ - Z230: ='Mentee Applications'!B789:B839
+ - Z231: ='Mentee Applications'!B790:B840
+ - Z232: ='Mentee Applications'!B791:B841
+ - Z233: ='Mentee Applications'!B792:B842
+ - Z234: ='Mentee Applications'!B793:B843
+ - Z235: ='Mentee Applications'!B794:B844
+ - Z236: ='Mentee Applications'!B795:B845
+ - Z237: ='Mentee Applications'!B796:B846
+ - Z238: ='Mentee Applications'!B797:B847
+ - Z239: ='Mentee Applications'!B798:B848
+ - Z240: ='Mentee Applications'!B799:B849
+ - Z241: ='Mentee Applications'!B800:B850
+ - Z242: ='Mentee Applications'!B801:B851
+ - Z243: ='Mentee Applications'!B802:B852
+ - Z244: ='Mentee Applications'!B803:B853
+ - Z245: ='Mentee Applications'!B804:B854
+ - Z246: ='Mentee Applications'!B805:B855
+ - Z247: ='Mentee Applications'!B806:B856
+ - Z248: ='Mentee Applications'!B807:B857
+ - Z249: ='Mentee Applications'!B808:B858
+ - Z250: ='Mentee Applications'!B809:B859
+ - Z251: ='Mentee Applications'!B810:B860
+ - Z252: ='Mentee Applications'!B811:B861
+ - Z253: ='Mentee Applications'!B812:B862
+ - Z254: ='Mentee Applications'!B813:B863
+ - Z255: ='Mentee Applications'!B814:B864
+ - Z256: ='Mentee Applications'!B815:B865
+ - Z257: ='Mentee Applications'!B816:B866
+ - Z258: ='Mentee Applications'!B817:B867
+ - Z259: ='Mentee Applications'!B818:B868
+ - Z260: ='Mentee Applications'!B819:B869
+ - Z261: ='Mentee Applications'!B820:B870
+ - Z262: ='Mentee Applications'!B821:B871
+ - Z263: ='Mentee Applications'!B822:B872
+ - Z264: ='Mentee Applications'!B823:B873
+ - Z265: ='Mentee Applications'!B824:B874
+ - Z266: ='Mentee Applications'!B825:B875
+ - Z267: ='Mentee Applications'!B826:B876
+ - Z268: ='Mentee Applications'!B827:B877
+ - Z269: ='Mentee Applications'!B828:B878
+ - Z270: ='Mentee Applications'!B829:B879
+ - Z271: ='Mentee Applications'!B830:B880
+ - Z272: ='Mentee Applications'!B831:B881
+ - Z273: ='Mentee Applications'!B832:B882
+ - Z274: ='Mentee Applications'!B833:B883
+ - Z275: ='Mentee Applications'!B834:B884
+ - Z276: ='Mentee Applications'!B835:B885
+ - Z277: ='Mentee Applications'!B836:B886
+ - Z278: ='Mentee Applications'!B837:B887
+ - Z279: ='Mentee Applications'!B838:B888
+ - Z280: ='Mentee Applications'!B839:B889
+ - Z281: ='Mentee Applications'!B840:B890
+ - Z282: ='Mentee Applications'!B841:B891
+ - Z283: ='Mentee Applications'!B842:B892
+ - Z284: ='Mentee Applications'!B843:B893
+ - Z285: ='Mentee Applications'!B844:B894
+ - Z286: ='Mentee Applications'!B845:B895
+ - Z287: ='Mentee Applications'!B846:B896
+ - Z288: ='Mentee Applications'!B847:B897
+ - Z289: ='Mentee Applications'!B848:B898
+ - Z290: ='Mentee Applications'!B849:B899
+ - Z291: ='Mentee Applications'!B850:B900
+ - Z292: ='Mentee Applications'!B851:B901
+ - Z293: ='Mentee Applications'!B852:B902
+ - Z294: ='Mentee Applications'!B853:B903
+ - Z295: ='Mentee Applications'!B854:B904
+ - Z296: ='Mentee Applications'!B855:B905
+ - Z297: ='Mentee Applications'!B856:B906
+ - Z298: ='Mentee Applications'!B857:B907
+ - Z299: ='Mentee Applications'!B858:B908
+ - Z300: ='Mentee Applications'!B859:B909
+ - Z301: ='Mentee Applications'!B860:B910
+ - Z302: ='Mentee Applications'!B861:B911
+ - Z303: ='Mentee Applications'!B862:B912
+ - Z304: ='Mentee Applications'!B863:B913
+ - Z305: ='Mentee Applications'!B864:B914
+ - Z306: ='Mentee Applications'!B865:B915
+ - Z307: ='Mentee Applications'!B866:B916
+ - Z308: ='Mentee Applications'!B867:B917
+ - Z309: ='Mentee Applications'!B868:B918
+ - Z310: ='Mentee Applications'!B869:B919
+ - Z311: ='Mentee Applications'!B870:B920
+ - Z312: ='Mentee Applications'!B871:B921
+ - Z313: ='Mentee Applications'!B872:B922
+ - Z314: ='Mentee Applications'!B873:B923
+ - Z315: ='Mentee Applications'!B874:B924
+ - Z316: ='Mentee Applications'!B875:B925
+ - Z317: ='Mentee Applications'!B876:B926
+ - Z318: ='Mentee Applications'!B877:B927
+ - Z319: ='Mentee Applications'!B878:B928
+ - Z320: ='Mentee Applications'!B879:B929
+ - Z321: ='Mentee Applications'!B880:B930
+ - Z322: ='Mentee Applications'!B881:B931
+ - Z323: ='Mentee Applications'!B882:B932
+ - Z324: ='Mentee Applications'!B883:B933
+ - Z325: ='Mentee Applications'!B884:B934
+ - Z326: ='Mentee Applications'!B885:B935
+ - Z327: ='Mentee Applications'!B886:B936
+ - Z328: ='Mentee Applications'!B887:B937
+ - Z329: ='Mentee Applications'!B888:B938
+ - Z330: ='Mentee Applications'!B889:B939
+ - Z331: ='Mentee Applications'!B890:B940
+ - Z332: ='Mentee Applications'!B891:B941
+ - Z333: ='Mentee Applications'!B892:B942
+ - Z334: ='Mentee Applications'!B893:B943
+ - Z335: ='Mentee Applications'!B894:B944
+ - Z336: ='Mentee Applications'!B895:B945
+ - Z337: ='Mentee Applications'!B896:B946
+ - Z338: ='Mentee Applications'!B897:B947
+ - Z339: ='Mentee Applications'!B898:B948
+ - Z340: ='Mentee Applications'!B899:B949
+ - Z341: ='Mentee Applications'!B900:B950
+ - Z342: ='Mentee Applications'!B901:B951
+ - Z343: ='Mentee Applications'!B902:B952
+ - Z344: ='Mentee Applications'!B903:B953
+ - Z345: ='Mentee Applications'!B904:B954
+ - Z346: ='Mentee Applications'!B905:B955
+ - Z347: ='Mentee Applications'!B906:B956
+ - Z348: ='Mentee Applications'!B907:B957
+ - Z349: ='Mentee Applications'!B908:B958
+ - Z350: ='Mentee Applications'!B909:B959
+ - Z351: ='Mentee Applications'!B910:B960
+ - Z352: ='Mentee Applications'!B911:B961
+ - Z353: ='Mentee Applications'!B912:B962
+ - Z354: ='Mentee Applications'!B913:B963
+ - Z355: ='Mentee Applications'!B914:B964
+ - Z356: ='Mentee Applications'!B915:B965
+ - Z357: ='Mentee Applications'!B916:B966
+ - Z358: ='Mentee Applications'!B917:B967
+ - Z359: ='Mentee Applications'!B918:B968
+ - Z360: ='Mentee Applications'!B919:B969
+ - Z361: ='Mentee Applications'!B920:B970
+ - Z362: ='Mentee Applications'!B921:B971
+ - Z363: ='Mentee Applications'!B922:B972
+ - Z364: ='Mentee Applications'!B923:B973
+ - Z365: ='Mentee Applications'!B924:B974
+ - Z366: ='Mentee Applications'!B925:B975
+ - Z367: ='Mentee Applications'!B926:B976
+ - Z368: ='Mentee Applications'!B927:B977
+ - Z369: ='Mentee Applications'!B928:B978
+ - Z370: ='Mentee Applications'!B929:B979
+ - Z371: ='Mentee Applications'!B930:B980
+ - Z372: ='Mentee Applications'!B931:B981
+ - Z373: ='Mentee Applications'!B932:B982
+ - Z374: ='Mentee Applications'!B933:B983
+ - Z375: ='Mentee Applications'!B934:B984
+ - Z376: ='Mentee Applications'!B935:B985
+ - Z377: ='Mentee Applications'!B936:B986
+ - Z378: ='Mentee Applications'!B937:B987
+ - Z379: ='Mentee Applications'!B938:B988
+ - Z380: ='Mentee Applications'!B939:B989
+ - Z381: ='Mentee Applications'!B940:B990
+ - Z382: ='Mentee Applications'!B941:B991
+ - Z383: ='Mentee Applications'!B942:B992
+ - Z384: ='Mentee Applications'!B943:B993
+ - Z385: ='Mentee Applications'!B944:B994
+ - Z386: ='Mentee Applications'!B945:B995
+ - Z387: ='Mentee Applications'!B946:B996
+ - Z388: ='Mentee Applications'!B947:B997
+ - Z389: ='Mentee Applications'!B948:B998
+ - Z390: ='Mentee Applications'!B949:B999
+ - Z391: ='Mentee Applications'!B950:B1000
+ - Z392: ='Mentee Applications'!B951:B1001
+ - Z393: ='Mentee Applications'!B952:B1002
+ - Z394: ='Mentee Applications'!B953:B1003
+ - Z395: ='Mentee Applications'!B954:B1004
+ - Z396: ='Mentee Applications'!B955:B1005
+ - Z397: ='Mentee Applications'!B956:B1006
+ - Z398: ='Mentee Applications'!B957:B1007
+ - Z399: ='Mentee Applications'!B958:B1008
+ - Z400: ='Mentee Applications'!B959:B1009
+ - Z401: ='Mentee Applications'!B960:B1010
+ - Z402: ='Mentee Applications'!B961:B1011
+ - Z403: ='Mentee Applications'!B962:B1012
+ - Z404: ='Mentee Applications'!B963:B1013
+ - Z405: ='Mentee Applications'!B964:B1014
+ - Z406: ='Mentee Applications'!B965:B1015
+ - Z407: ='Mentee Applications'!B966:B1016
+ - Z408: ='Mentee Applications'!B967:B1017
+ - Z409: ='Mentee Applications'!B968:B1018
+ - Z410: ='Mentee Applications'!B969:B1019
+ - Z411: ='Mentee Applications'!B970:B1020
+ - Z412: ='Mentee Applications'!B971:B1021
+ - Z413: ='Mentee Applications'!B972:B1022
+ - Z414: ='Mentee Applications'!B973:B1023
+ - Z415: ='Mentee Applications'!B974:B1024
+ - Z416: ='Mentee Applications'!B975:B1025
+ - Z417: ='Mentee Applications'!B976:B1026
+ - Z418: ='Mentee Applications'!B977:B1027
+ - Z419: ='Mentee Applications'!B978:B1028
+ - Z420: ='Mentee Applications'!B979:B1029
+ - Z421: ='Mentee Applications'!B980:B1030
+ - Z422: ='Mentee Applications'!B981:B1031
+ - Z423: ='Mentee Applications'!B982:B1032
+ - Z424: ='Mentee Applications'!B983:B1033
+ - Z425: ='Mentee Applications'!B984:B1034
+ - Z426: ='Mentee Applications'!B985:B1035
+ - Z427: ='Mentee Applications'!B986:B1036
+ - Z428: ='Mentee Applications'!B987:B1037
+ - Z429: ='Mentee Applications'!B988:B1038
+ - Z430: ='Mentee Applications'!B989:B1039
+ - Z431: ='Mentee Applications'!B990:B1040
+ - Z432: ='Mentee Applications'!B991:B1041
+ - Z433: ='Mentee Applications'!B992:B1042
+ - AB3:AB439 (437 rows, sample AB3): =IF(A3="Vaishnavi", Z$2:Z$52, IF(A3="Hania", AA$2:AA, ""))
+ - AZ2:AZ372 (371 rows, sample AZ2): =IF(A2="Vaishnavi", TOROW('Mentee Applications'!B$2:B$52, 1), IF(A2="Hania", TOROW('Mentee Applications'!B$53:B, 1), ""))
+
+### Tab: "Mentor Selection (V+H)" (Rows: 1000, Cols: 8)
+ Headers (Row 1): A1: "Evaluator " | B1: "Candidate Name" | C1: "Reason" | D1: "Mentor Data" | E1: "Score (2 indicates decent, 3 is exceptional)" | F1: "Extra Notes" | G1: "Who will invite them to an interview?" | H1: "Have we sent the email?"
+ Formulas:
+ - D3:D10 (8 rows, sample D3): =IF(B3="", "", HYPERLINK("#gid=1820813343&range=B" & MATCH(B3, 'Mentor Applications'!B:B, 0), "🔗 Click to View Row"))
+ - D14:D1000 (987 rows, sample D14): =IF(B14="", "", HYPERLINK("#gid=1820813343&range=B" & MATCH(B14, 'Mentor Applications'!B:B, 0), "🔗 Click to View Row"))
+
+### Tab: "Pair Matching" (Rows: 1000, Cols: 8)
+ Headers (Row 1): A1: "Batch #" | B1: "Mentee Name" | C1: "Mentee Data" | D1: "Matched Mentor" | E1: "Mentor Data" | F1: "Match Rationale" | G1: "Match Status" | H1: "Notes / Flags"
+ Formulas:
+ - C2:C14 (13 rows, sample C2): =IF(B2="", "", HYPERLINK("#gid=186747359&range=B" & MATCH(B2, 'Mentee Applications'!B:B, 0), "🔗 Click to View Row"))
+ - C16:C18 (3 rows, sample C16): =IF(B16="", "", HYPERLINK("#gid=186747359&range=B" & MATCH(B16, 'Mentee Applications'!B:B, 0), "🔗 Click to View Row"))
+ - C21:C1000 (980 rows, sample C21): =IF(B21="", "", HYPERLINK("#gid=186747359&range=B" & MATCH(B21, 'Mentee Applications'!B:B, 0), "🔗 Click to View Row"))
+ - E2:E14 (13 rows, sample E2): =IF(D2="", "", HYPERLINK("#gid=1820813343&range=B" & MATCH(D2, 'Mentor Applications'!B:B, 0), "🔗 Click to View Row"))
+ - E16:E18 (3 rows, sample E16): =IF(D16="", "", HYPERLINK("#gid=1820813343&range=B" & MATCH(D16, 'Mentor Applications'!B:B, 0), "🔗 Click to View Row"))
+ - E21:E1000 (980 rows, sample E21): =IF(D21="", "", HYPERLINK("#gid=1820813343&range=B" & MATCH(D21, 'Mentor Applications'!B:B, 0), "🔗 Click to View Row"))
+
+### Tab: "Sheet5" (Rows: 124, Cols: 22)
+ Headers (Row 1): A1: "" | B1: "" | C1: "" | D1: "" | E1: "" | F1: "" | G1: "" | H1: "" | I1: "" | J1: "" | K1: "" | L1: "" | M1: "" | N1: "" | O1: "" | P1: "" | Q1: "" | R1: "" | S1: "" | T1: "" | U1: "" | V1: ""
+ Formulas:
+ - A2: =UNIQUE(FILTER('Selection (Vaishnavi & Hania)'!B2:B, 'Selection (Vaishnavi & Hania)'!E2:E=3))
+
+ - A94: =UNIQUE(FILTER('Selection (Vaishnavi & Hania)'!B2:B, 'Selection (Vaishnavi & Hania)'!E2:E=2))
+ - B2:B40 (39 rows, sample B2): =IF(A2="", "", IFERROR(XLOOKUP("*"&TRIM(A2)&"*", 'Mentee Applications'!$B$1:$B$1555, 'Mentee Applications'!$C$1:$H$1555, , 2), XLOOKUP("*"&TRIM(A2)&"*", 'Mentee Applications'!$A$1:$A$1555, 'Mentee Applications'!$C$1:$H$1555, "Name Not Found", 2)))
+
+ - B42:B124 (83 rows, sample B42): =IF(A42="", "", IFERROR(LET(data, CHOOSECOLS(XLOOKUP("*"&TRIM(A42)&"*", 'Mentee Applications'!$B$1:$B$1555, 'Mentee Applications'!$A$1:$ZZ$1555, , 2), 3, 4, 5, 6, 7, 8, 14, 11, 17, 25), IF(data="", "N/A", data)), LET(data, CHOOSECOLS(XLOOKUP("*"&TRIM(A42)&"*", 'Mentee Applications'!$A$1:$A$1555, 'Mentee Applications'!$A$1:$ZZ$1555, "Name Not Found", 2), 3, 4, 5, 6, 7, 8, 14, 11, 17, 25), IF(data="", "N/A", data))))
+ - H2:H40 (39 rows, sample H2): =IF(A2="", "", IFERROR(LET(data, CHOOSECOLS(XLOOKUP("*"&TRIM(A2)&"*", 'Mentee Applications'!$B$1:$B$1555, 'Mentee Applications'!$A$1:$ZZ$1555, , 2), 14, 11, 17, 25), IF(data="", "N/A", data)), LET(data, CHOOSECOLS(XLOOKUP("*"&TRIM(A2)&"*", 'Mentee Applications'!$A$1:$A$1555, 'Mentee Applications'!$A$1:$ZZ$1555, "Name Not Found", 2), 14, 11, 17, 25), IF(data="", "N/A", data))))
+
+ - L2: =UNIQUE(FILTER('Mentor Selection (V+H)'!B2:B, 'Mentor Selection (V+H)'!E2:E=3))
+
+ - M2: =IFERROR(MAP(L2:INDEX(L2:L, COUNTA(L2:L)), LAMBDA(name, IF(name="", "", IFERROR(LET(data, CHOOSECOLS(XLOOKUP("*"&TRIM(name)&"*", 'Mentor Applications'!$B$1:$B$1500, 'Mentor Applications'!$A$1:$ZZ$1500, , 2), 3, 4, 6, 8, 7, 9, 24, 12, 20, 19), IF(data="", "N/A", data)), "Mentor Not Found")))), "")
+
+
+### Tab: "Potential Applicants" (Rows: 98, Cols: 4)
+ Headers (Row 1): A1: "Mentor Name" | B1: "Mentor Email" | C1: "Mentee Name" | D1: "Mentee Email"
+ Formulas:
+ - A2: ='Mentor Selection (V+H)'!B30
+ - A3: ='Mentor Selection (V+H)'!B31
+ - A4: ='Mentor Selection (V+H)'!B32
+ - A5: ='Mentor Selection (V+H)'!B33
+ - A6: ='Mentor Selection (V+H)'!B34
+ - A7: ='Mentor Selection (V+H)'!B35
+ - A8: ='Mentor Selection (V+H)'!B36
+ - A9: ='Mentor Selection (V+H)'!B37
+ - A10: ='Mentor Selection (V+H)'!B38
+ - A11: ='Mentor Selection (V+H)'!B39
+ - A12: ='Mentor Selection (V+H)'!B40
+ - A13: ='Mentor Selection (V+H)'!B41
+ - A68: =UNIQUE(FILTER('Selection (Vaishnavi & Hania)'!B:B, 'Selection (Vaishnavi & Hania)'!E:E = 2))
+ - B2:B9 (8 rows, sample B2): =XLOOKUP(A2, 'Mentor Applications'!B:B, 'Mentor Applications'!C:C, "Not Found")
+ - B68:B98 (31 rows, sample B68): =XLOOKUP(A68, 'Mentee Applications'!B:B, 'Mentee Applications'!C:C, "Not Found")
+ - C2: =UNIQUE(FILTER('Selection (Vaishnavi & Hania)'!B:B, 'Selection (Vaishnavi & Hania)'!E:E = 3, ('Selection (Vaishnavi & Hania)'!H:H = FALSE) + ('Selection (Vaishnavi & Hania)'!H:H = "")))
+
+ - D2:D8 (7 rows, sample D2): =XLOOKUP(C2, 'Mentee Applications'!B:B, 'Mentee Applications'!C:C, "Not Found")
+ - D10:D65 (56 rows, sample D10): =XLOOKUP(C10, 'Mentee Applications'!B:B, 'Mentee Applications'!C:C, "Not Found")
+
+========================================
+2. BOUND APPS SCRIPT CODE
+========================================
+
+Could not fetch script files.
+Response: {
+  "error": {
+    "code": 403,
+    "message": "Apps Script API has not been used in project 188927877221 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/script.googleapis.com/overview?project=188927877221 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.",
+    "status": "PERMISSION_DENIED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+        "reason": "SERVICE_DISABLED",
+        "domain": "googleapis.com",
+        "metadata": {
+          "service": "script.googleapis.com",
+          "containerInfo": "188927877221",
+          "activationUrl": "https://console.developers.google.com/apis/api/script.googleapis.com/overview?project=188927877221",
+          "consumer": "projects/188927877221",
+          "serviceTitle": "Apps Script API"
+        }
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",
+        "locale": "en-US",
+        "message": "Apps Script API has not been used in project 188927877221 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/script.googleapis.com/overview?project=188927877221 then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Google developers console API activation",
+            "url": "https://console.developers.google.com/apis/api/script.googleapis.com/overview?project=188927877221"
+          }
+        ]
+      }
+    ]
+  }
+}
+
