@@ -1,4 +1,4 @@
-# CGG Internship Connect — Operations & Systems
+# CGG Internship Connect: Operations & Systems
 
 > **End-to-end digital intake architecture, algorithmic mentor-mentee matching engine, relational contact hub, and event-driven onboarding pipeline engineered for the Career Girl Global (CGG) Internship Connect Mentorship Program.**
 
